@@ -148,15 +148,42 @@ Build one per week. Your portfolio does the talking.
 
 
 - []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+
+
+
+## Low-Level Design Problems
+
+Low-level design problems being asked right now that you must solve:
+
+1. [Food Ordering and Delivery System](https://lnkd.in/d2tvaJrM) (BookMyShow)
+2. [Review a Job Submission and Retry API](https://lnkd.in/di5Xu9aZ) (Apple)
+3. [In-Memory File System](https://lnkd.in/dEfi9Nv6) (Goldman Sachs)
+4. [Music Player](https://lnkd.in/dU24fc5d) (Microsoft)
+5. [Stack Class](https://lnkd.in/dkzU9RfR) (TikTok)
+6. [Twitter](https://lnkd.in/dic9UXzu) (Okta)
+7. [Lazy Array with Cached Transformations](https://lnkd.in/dmxWH45e) (Databricks)
+8. [Review Workflow State Machine](https://lnkd.in/dNNfFyZn) (Linear)
+9. [Multithreaded Image Processing Job Service](https://lnkd.in/dBpgpJDD) (Anthropic)
+10. [Annotated Employee, Department, and Address Models](https://lnkd.in/dxKM72mi) (Oracle)
+11. [Transaction Risk Scoring Engine](https://lnkd.in/da6N24rz) (Ripple)
+12. [Notification System with Channel Preferences](https://lnkd.in/d75Y7eEm) (Amazon)
+13. [The Linux find Command](https://lnkd.in/dkUt5mqd) (Amazon)
+14. [Rule-Based Event Routing Engine](https://lnkd.in/dMzhnSek) (Amazon)
+15. [Reusable Retry Mechanism in Java](https://lnkd.in/dkntxT57) (Amazon)
+16. [Poker Game](https://lnkd.in/dwSt_SFV) (OpenAI)
+17. [Tennis Scoring System](https://lnkd.in/d44CEXqy) (Reddit)
+18. [Robot Simulator on a Grid](https://lnkd.in/d-qA_QZP) (Shopify)
+19. [Jigsaw Puzzle](https://lnkd.in/d2qxsNJr) (Asana)
+20. [Stock Trading Platform](https://lnkd.in/dT6wywV6) (Angel One)
+21. [Coupon and Discount Engine](https://lnkd.in/d8kEVsek) (Amazon)
+22. [Product Return and Refund System](https://lnkd.in/deAB27Se) (Amazon)
+23. [Custom Pizza Ordering System](https://lnkd.in/d58JkxEU) (Amazon)
+24. [Ticket Reservation System with Expiring Holds](https://lnkd.in/dWFdQKMU) (Amazon)
+25. [Hotel Vending Machine](https://lnkd.in/dpzR2dg6) (Amazon)
+26. [Parking Lot](https://lnkd.in/d8VrY9zP) (Amazon)
+27. [Parking System](https://lnkd.in/d3jcBUZG) (Goldman Sachs)
+28. [Movie Ticket Booking System like BookMyShow](https://lnkd.in/dbnATEFV) (BookMyShow)
+
 - []()
 
 
@@ -164,6 +191,15 @@ Build one per week. Your portfolio does the talking.
 - 175 Ways to Get More Done In Less Time - David Cottrell, Mark Layton
 - 
 
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
 
 
 # Author
